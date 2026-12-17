@@ -12,7 +12,7 @@ Ova uputa objašnjava kako pomoću alata Pandoc iz postojeće Markdown datoteke 
 
 ## Koraci
 
-1. Instalirajte Pandoc preko upravitelja paketa svojeg sustava, na primjer na Debianu i Ubuntuu naredbom `sudo apt install pandoc`, a na macOS-u naredbom `brew install pandoc`.
+1. Instalirajte Pandoc preko package managera, na primjer na Debianu i Ubuntuu naredbom `sudo apt install pandoc`, a na macOS-u naredbom `brew install pandoc`.
 2. Provjerite je li Pandoc ispravno instaliran:
 
    ```bash
@@ -32,4 +32,4 @@ Ova uputa objašnjava kako pomoću alata Pandoc iz postojeće Markdown datoteke 
 
 ## Očekivani rezultat
 
-U mapi se nalazi datoteka `izlaz.html` koja sadrži sadržaj izvorne Markdown datoteke pretvoren u HTML: naslovi su postali elementi `<h1>`–`<h6>`, popisi elementi `<ul>` i `<ol>`, a blokovi koda elementi `<pre><code>`. Datoteka se u pregledniku prikazuje ispravno, bez dodatnih alata.
+U mapi se nalazi datoteka `izlaz.html` koja sadrži sadržaj izvorne Markdown datoteke pretvoren u HTML: naslovi su postali elementi `<h1>`–`<h6>`, popisi elementi `<ul>` i `<ol>`, a blokovi koda elementi `<pre><code>`. Datoteka se u browseru prikazuje ispravno, bez dodatnih alata.
